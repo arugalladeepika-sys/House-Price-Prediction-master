@@ -44,7 +44,6 @@ This project involves building a machine learning model to predict house prices 
 - The `submission.csv` file contains the predicted house prices for the test dataset.
 - The trained model (`gbr.pkl`) is stored as a pickle file for future use or deployment.
 
-For any further inquiries or improvements, feel free to reach out.
+## Inter ID: CITS4130
 
-### Connect me:
-[Linkedin](https://www.linkedin.com/in/nirdesh-devadiya-55b408209)
+
